@@ -1,0 +1,221 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>跳进照片里 · 校园藏信局</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ee;color:#252e3b;font:15px/1.65 "Microsoft Yahei",sans-serif}main,header,footer{width:min(1160px,93%);margin:auto}header,nav,.row,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:22px 0}header{border-bottom:1px solid #dcd9ce}b.logo{font-size:21px;letter-spacing:1px;display:flex;align-items:center;gap:10px}.mark{display:inline-grid;place-items:center;width:40px;height:34px;background:#1b5bda;color:white;border-radius:9px;font-size:26px;transform:rotate(-9deg)}button,input,textarea,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:none;background:transparent;font-weight:600;padding:10px 15px;border-radius:9px;transition:.2s}button:hover{background:#e4e9f4;color:#194fc3}button:active{transform:scale(.97)}.blue,.blue:hover{color:white;background:#2056cf;box-shadow:0 3px #153d9a}.blue:hover{background:#1645ab}.muted,footer,small{font-size:13px;color:#626b79}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,40px);letter-spacing:-1px;line-height:1.3}h2{font-size:24px}h3{font-size:19px}section{margin:28px 0}.between{justify-content:space-between}.eyebrow{font:bold 12px/2 monospace;letter-spacing:2px;color:#1d55c6}.layout{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(290px,1fr);gap:22px;align-items:stretch}.paper,.frame,.tile{background:#fff;border:1px solid #dddcd3;border-radius:18px;box-shadow:0 4px 0 #eae6db}.frame{padding:10px;display:grid;align-content:center;justify-items:center;min-width:0}.photo{position:relative;max-width:100%;width:fit-content;overflow:hidden;border-radius:11px;cursor:crosshair;touch-action:manipulation}.photo img{display:block;max-width:100%;max-height:61vh;user-select:none;-webkit-user-drag:none}.paper{padding:26px;display:flex;flex-direction:column;gap:17px;position:relative;overflow:hidden}.paper:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:repeating-linear-gradient(120deg,#2961c4 0 15px,transparent 15px 26px,#ee7052 26px 41px,transparent 41px 52px)}.quote{text-wrap:balance;font: bold 24px/1.6 STSong,SimSun,serif;overflow-wrap:anywhere}.stamp{border:1px dashed #ce573c;color:#bf472e;padding:3px 9px;transform:rotate(4deg);font-size:13px;border-radius:5px}.feedback{padding:13px;background:#f5f5ef;border-radius:10px;font-size:14px;min-height:68px;display:flex;align-items:center}.bottom{margin-top:auto;border-top:1px dashed #cccec9;padding-top:10px}.bottom button{font-size:14px;padding:7px 8px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{padding:12px;display:flex;align-items:center;gap:14px;text-align:left;min-width:0}.tile img{width:92px;height:70px;border-radius:10px;object-fit:cover}.tile span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.tile.active{border:2px solid #3667cf;background:#f2f6ff}.tile small{display:block;font-weight:400}.pin{position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;display:grid;place-items:center;font-size:30px;color:white;background:#2056cf;width:46px;height:46px;box-shadow:0 0 0 6px #ffffff80}.pulse{border:4px solid white;animation:pulse 1.1s forwards}.zone{background:#ffde6640;border:3px dashed white;box-shadow:0 0 0 999px #14234355}@keyframes pulse{to{opacity:0;transform:translate(-50%,-50%) scale(3)}}dialog{width:min(520px,92%);border:none;border-radius:18px;padding:0;color:inherit;box-shadow:0 20px 100px #17264a44}dialog[open]{animation:open .28s ease-out}dialog::backdrop{background:#15223d77;backdrop-filter:blur(6px)}@keyframes open{from{opacity:.4;transform:translateY(24px) scale(.92)}}.letter{font:20px/36px STSong,SimSun,serif;background:repeating-linear-gradient(transparent 0 35px,#cad6e9 35px 36px);white-space:pre-wrap;overflow-wrap:anywhere;min-height:144px}input:not([type=checkbox]),textarea,select{border:1px solid #cad0d9;border-radius:8px;width:100%;padding:9px;background:white}textarea{resize:vertical}label{display:block;font-size:14px}footer{border-top:1px solid #dedbd2}.link{color:#2056cf}.danger{color:#b74734}button:disabled{opacity:.5;cursor:default}a{color:#2056cf}.chips{gap:6px}.chips button{font-size:14px;padding:7px 12px}.sel{background:#dfe8ff;color:#174cb9}.photo img.overlay{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.compare{background:#edf2fb;border-radius:9px;padding:10px}
+@media(max-width:850px){.layout,.cards{grid-template-columns:1fr}.paper{padding:20px;gap:12px}.photo img{max-height:52vh}.layout{gap:12px}.quote{font-size:21px}section{margin:18px 0}header{padding:14px 0}b.logo{font-size:17px}.mark{width:32px;height:29px}nav{gap:0}button{padding:9px}.hideSmall{display:none}.feedback{min-height:45px}.tile img{height:58px}.frame{padding:6px}.eyebrow{font-size:11px}.row{gap:8px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+header nav{flex-wrap:wrap}.paper strong{overflow-wrap:anywhere}#trail:empty{display:none}#trail{max-height:155px;overflow:auto}#extra{padding:0 4px 6px}#mode{display:block}#added .row{margin-top:5px}
+main,header,footer{width:min(1480px,94%)}
+.toolbar{margin:20px 0}.toolbar h1{font-size:23px;letter-spacing:0}.toolbar small{font-weight:400;margin-left:6px}
+#refresh{color:#2056cf;background:#e9eeff;padding:8px 16px;border-radius:24px}
+#wall{columns:4;column-gap:18px;margin-bottom:35px}
+.post{background:white;display:inline-block;vertical-align:top;break-inside:avoid;width:100%;padding:0 0 14px;margin:0 0 18px;overflow:hidden;text-align:left;border-radius:17px;box-shadow:0 2px 6px #182f4710}
+.post:hover{background:white;box-shadow:0 7px 22px #24324a20;transform:translateY(-2px)}
+.cover{position:relative;overflow:hidden}.post img{display:block;width:100%;height:auto;max-height:62vh;object-fit:cover;transition:transform .45s}
+.post:hover img{transform:scale(1.03)}.cover span{font-size:12px;position:absolute;right:10px;top:10px;color:white;border-radius:16px;padding:3px 10px;background:#17203788}
+.post strong,.post small{display:block;margin:10px 14px 0;overflow-wrap:anywhere}.post small{font-weight:400;margin-top:5px}
+@media(min-width:1530px){#wall{columns:5}}
+@media(max-width:1050px){#wall{columns:3}}
+@media(max-width:740px){#wall{columns:2;column-gap:10px}.post{margin-bottom:10px;font-size:14px}.post strong,.post small{margin:8px 9px 0}.post small{font-size:12px}header{gap:6px}nav button{font-size:13px;padding:7px}.toolbar{margin:12px 0}}
+</style></head><body>
+<header><b class="logo"><span class="mark">✉</span>跳进照片里</b><nav><button onclick="home()">校园相册</button><button class="blue" onclick="compose()">＋ 藏一封信</button></nav></header>
+<main id="app"></main><footer>校园藏信局　·　离线试玩 01 <span>示例为虚构插画与故事，照片仅在本机处理</span></footer>
+<dialog id="modal"></dialog>
+<script id="payload" type="application/json">[]</script>
+<script>
+const $=id=>document.getElementById(id), app=$('app'), modal=$('modal');
+const original=document.documentElement.outerHTML;
+function scene(mode){
+const night=mode===1, field=mode===2;
+let svg='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="'+(night?'#474883':'#76bde2')+'"/><stop offset=".6" stop-color="'+(night?'#ffac83':'#ffe6ac')+'"/></linearGradient><linearGradient id="wood" x2=".2" y2="1"><stop stop-color="#f9bd75"/><stop offset="1" stop-color="#ae5c4b"/></linearGradient><filter id="grain"><feTurbulence baseFrequency=".58" numOctaves="3" stitchTiles="stitch"/></filter></defs>';
+function rect(x,y,w,h,c,r=0){svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" rx="'+r+'"/>'}
+function circle(x,y,r,c){svg+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
+function path(d,c){svg+='<path d="'+d+'" fill="'+c+'"/>'}
+rect(0,0,960,600,'url(#sky)');circle(700,117,59,'#fff2bf');circle(700,117,86,'#fff9d825');
+for(let i=0;i<6;i++){let x=i*191-53,y=63+(i*59%120);for(let k=0;k<5;k++)rect(x+k*21,y-k*5,113-k*11,5,'#fff7da88',3)}
+for(let k=0;k<4;k++)path('M'+(397+k*39)+' '+(78+k%3*17)+'q9 -3 14 4q4 -10 16 -9q-13 5 -15 14Z','#485575');
+for(let i=0;i<28;i++)circle(i*38,290,48+i%4*10,'#779998');
+for(let i=0;i<5;i++){let x=i*220-50,y=193+i*37%72;rect(x,y,180,154,'#db9066');rect(x,y,33,150,'#9f5b50');rect(x-4,y-7,188,12,'#ffdb9f');for(let j=0;j<18;j++)rect(x+44+j%6*22,y+17+Math.floor(j/6)*33,12,22,night&&j%3?'#ffdf8a':'#545e77')}
+for(let k=0;k<46;k++)circle(k*22,337,25+k*17%28,['#285556','#527451','#a1a94f','#65864d'][k%4]);
+if(field){rect(0,355,960,245,'#94aa59');path('M0 425H960V600H0Z','#c96550');for(let y of [440,470,512,574])rect(0,y,960,4,'#ffddaa');rect(676,124,12,307,'#35465a');rect(572,110,204,126,'#faf2d7');rect(630,165,90,62,'#c86549');rect(637,172,76,48,'#faf2d7');rect(626,219,100,9,'#dc4928');for(let i=0;i<8;i++)rect(638+i*11,228,3,38,'white');circle(250,490,46,'#873f32');circle(250,487,42,'#f5953e');rect(247,445,5,84,'#673e36');rect(208,484,84,5,'#673e36')}
+else{
+rect(0,350,960,250,'#a45f46');rect(0,379,960,221,'#edb373');
+for(let x of [12,271,536,852]){rect(x,0,21,365,'#33485b');rect(x+18,0,6,365,'#ffe0a4')}
+rect(0,41,960,14,'#34495a');rect(0,340,960,21,'#3e4752');rect(0,361,960,12,'#f5d296');
+path('M0 0H147Q173 141 91 291L137 419H0Z','#d47643');path('M0 0H106Q122 121 52 293L84 425H0Z','#b7543c');path('M960 0H839Q833 152 890 292L849 407H960Z','#f0a657');path('M960 0H913L919 281L898 405H960Z','#bd5b3f');
+path('M0 432L960 388V600H0Z','url(#wood)');path('M230 422L502 409L255 600H0Z','#ffdc8e');path('M558 409L805 399L633 600H323Z','#ffd88b');
+for(let i=0;i<5;i++){let x=60+i%2*17,y=428-i*20;rect(x,y,196,22,['#2a6265','#bf5636','#535481'][i%3],5);rect(x+11,y+4,181,13,'#ffdea0')}
+rect(353,323,11,96,'#313e4a');rect(317,413,82,10,'#223345',5);path('M284 343Q305 259 360 258Q415 259 433 343Z','#276b5b');rect(282,338,153,9,'#ffd694',5);
+path('M276 488L462 469L555 516L350 545Z','#754b45');path('M271 478L459 459L555 505L350 533Z','#fff3cf');path('M364 468L379 466L461 518L451 520Z','#ddad7e');
+for(let i=0;i<4;i++)rect(380+i*7,477+5*i,54,2,'#978a7d');
+rect(794,314,52,66,'#b95335',9);for(let i=0;i<6;i++)path('M820 319q'+(i*17-54)+' -109 '+(i*22-60)+' -87Q'+(783+i*14)+' 298 820 319Z','#42754c');
+if(night){rect(0,0,960,600,'#4a396437');rect(550,376,76,69,'#8cc2b9',13);rect(545,371,86,10,'#fff1bf');for(let i=0;i<7;i++)circle(560+i*8,419+i%3*7,6,['#f77c61','#fcd586'][i%2])}
+path('M574 600L593 441Q595 411 637 406L798 395Q850 395 851 441L871 600Z','#183263');
+path('M582 600L600 448Q606 417 641 416L799 405Q833 403 839 440L854 600Z','#2862c5');
+path('M602 455Q607 415 649 415L794 406Q831 403 837 435L801 425L642 434Z','#76a7ef');path('M731 600L841 463L854 600Z','#1b4995')
+}
+rect(0,0,960,600,'transparent');svg+='<rect width="100%" height="100%" filter="url(#grain)" opacity=".09"/></svg>';return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
+
+const sample=[
+{id:'a',place:'图书馆',date:'2023 · 春',hint:'每天第一个晒到太阳的座位。',body:'考研那年，坐我旁边的陌生人每天都给我留一颗糖。\n后来我也买了一袋，想等她来的时候分给她。可从那天起，她就没再来过。',img:scene(0),x:.744,y:.811},
+{id:'b',place:'图书馆',date:'2026 · 秋',hint:'窗边多了一罐甜甜的东西。',body:'那把蓝椅子还在。\n今天我把一罐糖放在了旁边。下次路过，记得拿一颗。',img:scene(1),x:.61,y:.68,parent:'a'},
+{id:'c',place:'操场',date:'2025 · 夏',hint:'落在跑道上的小太阳。',body:'最后一场球打完，我们谁都没说再见。\n毕业后的第一个周末，老地方，等你们。',img:scene(2),x:.26,y:.81}];
+function postcard(k){
+const palettes=[['#84caea','#fff1bc','#335953','#7da855'],['#7663a0','#ffb192','#3d345e','#98588a'],['#a2cfec','#fbf2d2','#3b637b','#73a4ac'],['#fabbbb','#ffe3bd','#784266','#bc637c'],['#355293','#ffaf7e','#212f54','#5c4882'],['#60bbba','#fff6bd','#186059','#78a552']];
+const [sky,light,dark,mid]=palettes[k],h=[800,570,730,500,820,660][k];
+let art='<svg xmlns="http://www.w3.org/2000/svg" width="600" height="'+h+'"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="'+sky+'"/><stop offset=".8" stop-color="'+light+'"/></linearGradient></defs>';
+function box(x,y,w,l,c,r=0){art+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+l+'" rx="'+r+'" fill="'+c+'"/>'}
+function dot(x,y,r,c){art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
+function path(d,c){art+='<path d="'+d+'" fill="'+c+'"/>'}
+function tree(x,y,t){box(x-5,y-t,10,t,dark);for(let i=0;i<17;i++)dot(x+45*Math.sin(i*21),y-t+34*Math.cos(i*17),40-i%5*4,i%4===0?dark:mid);for(let i=0;i<12;i++)dot(x+48*Math.cos(i*3),y-t-36+18*Math.sin(i*47),14,light+'60')}
+box(0,0,600,h,'url(#g)');dot(434,138,55,'#fff6c8');
+for(let i=0;i<9;i++)box(i*157%600-60,60+i*59%192,90+i*4,5+i%3*4,'#ffffff63',8);
+for(let i=0;i<4;i++)path('M'+(110+39*i)+' '+(125-i%3*15)+'q9 -3 14 4q4 -10 16 -9q-13 5 -15 14Z',dark);
+for(let i=0;i<19;i++)dot(i*36,h*.67,52+34*Math.sin(i*431),mid);
+box(0,h*.66,600,h*.34,dark);
+if(k===0||k===4){
+let y=h-365;
+for(let i=0;i<6;i++){box(i*105-20,y,105,177,i%2?'#bc674b':'#d68458');for(let j=0;j<3;j++)box(i*105,y+18+j*50,65,34,k===4&&i%2?'#ffda7d':dark)}
+box(215,y-163,164,336,'#f0ac79');box(240,y-58,115,231,'#ac5d50');path('M194 '+(y-163)+'h206L295 '+(y-266)+'Z',dark);
+dot(297,y-110,42,dark);dot(297,y-110,37,'#fff5d2');box(294,y-142,5,34,dark);box(296,y-112,23,5,dark);
+path('M267 '+(y+169)+'h60L550 '+h+'H60Z','#efae7f');
+for(let i=0;i<3;i++){tree(i*70,h-140,165-i*28);tree(600-i*70,h-140,165-i*28)}
+if(k===4){for(let i=0;i<30;i++)dot(i*97%600,i*43%215,2,'#fff5bf');box(98,339,12,403,dark);dot(104,325,38,'#ffedaa');dot(104,325,86,'#ffe89744')}
+}else if(k===1||k===5){
+for(let i=0;i<18;i++)box(i*36,h*.58-i*31%66,34,h*.23,dark);
+box(0,h*.65,600,h*.35,sky);for(let i=0;i<90;i++)box(i*101%610-30,h*.66+i*17%(h*.33),i%6*14+8,3,i%2?light:mid,2);
+path('M-20 '+h*.72+' Q280 '+h*.26+' 620 '+h*.72+'v24 Q280 '+h*.36+' -20 '+(h*.72+24)+'Z',dark);
+tree(12,h*.8,156);tree(584,h*.78,206);
+if(k===5){path('M260 519h110l-25 25h-59Z','#a85337');path('M310 511v-88l-45 88Z','#fff6d4')}
+}else{
+let y=h*.68;path('M259 '+y+'H340L600 '+h+'H0Z',light);
+for(let i=4;i>=0;i--){tree(i*53,y+112-i*25,270-42*i);tree(600-i*53,y+112-i*25,270-42*i)}
+if(k===2){for(let i=0;i<110;i++)dot(i*113%600,i*67%h,1+i%4,'#fff');box(0,h-115,600,115,'#e5f2ee');box(349,538,20,82,dark);path('M260 546a100 90 0 0 1 200 0Z','#dc4f37')}
+else{for(let i=0;i<63;i++)dot(i*113%600,i*67%h,2+i%5,'#ffded7');box(185,395,122,14,dark);box(202,405,8,32,dark);box(286,405,8,32,dark);box(187,363,119,25,'#a04c38')}
+}
+return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(art+'</svg>')}
+const extras=[
+['老教学楼','抬头看看，时间停在哪儿？','每次赶早八都要先看一眼楼上的钟。今天毕业，终于能慢慢走过去了。',.495,.406],
+['湖心桥','晚霞落在水上之前，先经过了桥的最高处。','走到桥中间的时候，刚好听到远处社团在唱歌。',.49,.51],
+['林荫道','雪地里唯一一抹红。','有一把伞落在雪里，像一朵很早就开的花。',.60,.70],
+['樱花路','走累了，坐下来吧。','我们在这张长椅上把毕业旅行计划了八遍。',.41,.79],
+['钟楼广场','天还没黑透，第一盏灯已经亮了。','晚自习结束去吃面，总会经过这盏灯。',.173,.396],
+['南湖','水上有一片白色的三角形。','我们做的小帆船真的漂到了对岸。',.49,.74]
+].map(([place,hint,body,x,y],i)=>({id:'view'+i,place,hint,body,x,y,date:'校园插画',img:postcard(i)}));
+sample.splice(1,0,extras[0],extras[1]);sample.splice(4,0,extras[2],extras[3]);sample.push(...extras.slice(4));
+const bundle=JSON.parse($('payload').textContent),entries=[],keys=['campusLetters1','leafLettersV1'];
+let saved=[];
+function loadShelf(){
+ const rows=keys.flatMap(key=>JSON.parse(localStorage.getItem(key)||'[]'));
+ return [...new Map(rows.map(s=>[s.id,s])).values()].sort((a,b)=>parseInt(b.id,36)-parseInt(a.id,36))
+}
+function syncShelf(){
+ try{saved=loadShelf()}catch{}
+ entries.splice(0,entries.length,...new Map([...saved,...bundle,...sample].map(s=>[s.id,s])).values())
+}
+syncShelf();
+
+const get=id=>entries.find(s=>s.id===id);
+let current,miss,filter='',draft,trial=false;
+function text(node,str){$(node).textContent=str}
+function myLetters(){syncShelf();if(!saved.length)return alert('还没有保存的信');modal.innerHTML='<div class="paper" id="mine"><button onclick="modal.close()">关闭</button></div>';saved.forEach(s=>{let b=document.createElement('button');b.textContent=s.place+' · '+s.date+' · '+s.hint;b.onclick=()=>{filter='';play(s);readLetter(s)};$('mine').append(b)});modal.showModal()}
+{let btn=document.createElement('button');btn.textContent='我的信';btn.onclick=myLetters;document.querySelector('nav').prepend(btn)}
+let previousOrder=[];
+function home(shuffle=false){
+modal.close();trial=false;filter='';syncShelf();
+let items=[...entries];
+if(shuffle){
+for(let i=items.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]]}
+if(items[0].id===previousOrder[0])items.push(items.shift())
+}
+previousOrder=items.map(s=>s.id);
+app.innerHTML='<div class="toolbar row between"><h1>全部 <small id="sum"></small></h1><button id="refresh" onclick="home(true)">↻　换一批</button></div><div id="wall"></div>';
+text('sum',items.length+' 封来信');
+const wall=$('wall');
+items.forEach(s=>{
+ const tile=document.createElement('button');tile.className='post';
+ tile.innerHTML='<div class="cover"><img alt=""><span></span></div><strong></strong><small></small>';
+ tile.querySelector('img').src=s.img;
+ tile.querySelector('span').textContent=sample.includes(s)?'示例':saved.some(t=>t.id===s.id)?'我的信':'收到的信';
+ tile.querySelector('strong').textContent=s.hint;
+ tile.querySelector('small').textContent='⌖  '+s.place+'　·　'+s.date;
+ tile.onclick=()=>play(s);wall.append(tile)
+});
+window.scrollTo(0,0)
+}
+window.addEventListener('storage',e=>{if(keys.includes(e.key)&&$('wall')&&!modal.open)home()});
+
+function frame(){return '<div class="frame"><div class="photo" id="photo"><img id="pic" alt="校园寻宝场景" draggable="false"></div></div>'}
+function topLine(title,label){return '<section class="row between"><div><div class="eyebrow">CAMPUS LETTERS　/　'+label+'</div><h1>'+title+'</h1></div><div class="row chips" id="chips"></div></section>'}
+function play(s,preview=false){
+modal.close();current=s;miss=0;trial=preview;
+app.innerHTML=topLine(preview?'试着找找你藏的信':'照片里，藏着一封信。',preview?'PREVIEW':'EXPLORE')+
+'<div class="layout">'+frame()+'<aside class="paper"><div class="row between"><strong id="location"></strong><span class="stamp" id="date"></span></div><div><div class="eyebrow">CLUE　/　寻信线索</div><p class="quote" id="clue"></p></div><ol id="trail" aria-live="polite" style="margin:0;padding-left:22px;overflow-wrap:anywhere"></ol><div id="feedback" role="status" class="feedback">点击照片里的物件，找出藏信的位置。</div><button class="blue" id="open" hidden onclick="readLetter()">✉　拆开这封信</button><div class="bottom row between"><button id="help" hidden onclick="assist()">缩小范围</button>'+(preview?'<button onclick="edit()">返回编辑</button>':'<button onclick="readLetter()">直接读信 ↗</button>')+'<small id="count">已尝试 0 次</small></div></aside></div><div id="album"></div>';
+text('location','✉　'+s.place);text('date',s.date);text('clue',s.hint);$('pic').src=s.img;
+$('pic').onclick=e=>{let r=e.target.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,d=Math.hypot(x-s.x*r.width,y-s.y*r.height),a=Math.max(24,.06*Math.min(r.height,r.width));
+if(!$('open').hidden)return;
+if(d<=a){text('count','第 '+(miss+1)+' 次找到');$('photo').querySelectorAll('span').forEach(el=>el.remove());pin(s.x,s.y,'','✉');$('open').hidden=false;$('help').hidden=true;text('feedback','找到了！有一封信在等你。');$('photo').lastChild.onclick=()=>readLetter(s);$('photo').lastChild.style.pointerEvents='auto';return}
+miss++;
+let tip=document.createElement('li'),dx=s.x*r.width-x,dy=s.y*r.height-y;
+let direction=(Math.abs(dy)>a*.5?(dy>0?'下':'上'):'')+(Math.abs(dx)>a*.5?(dx>0?'右':'左'):'');
+tip.textContent=s.hints?.[miss-1]||('从这次点击处往'+direction+'找，距离约为画面宽度的 '+Math.max(1,Math.round(d/r.width*100))+'%。');
+$('trail').append(tip);$('trail').scrollTop=$('trail').scrollHeight;text('count','已尝试 '+miss+' 次');text('feedback',d<3*a?'很近了！试试旁边的物件。':'有点远，换一个方向看看。');let p=pin(x/r.width,y/r.height,'pulse','');p.style.background=d<3*a?'#ec663c':'#2d83cb';setTimeout(()=>p.remove(),1100);$('help').hidden=miss<2};
+if(!preview)$('chips').innerHTML='<button class="link" onclick="home()">← 返回全部</button>';window.scrollTo(0,0)}
+function pin(x,y,cls,content){let p=document.createElement('span');p.className='pin '+cls;p.style.left=x*100+'%';p.style.top=y*100+'%';p.textContent=content;$('photo').append(p);return p}
+function assist(){if($('photo').querySelector('.zone'))return;let p=pin(current.x,current.y,'zone','');p.style.width=p.style.height=Math.max(105,$('pic').width*.34)+'px';text('feedback','信就在光圈里，再试一次。')}
+
+function readLetter(s=current){if(!s||typeof s.body!=="string")s=current;
+let prev=get(s.parent),next=entries.filter(e=>e.parent===s.id);
+modal.innerHTML='<article class="paper"><div class="row between"><b id="from"></b><button aria-label="关闭" onclick="modal.close()">✕</button></div><p class="letter" id="words"></p><small id="sign"></small><div class="row" id="actions"></div><div id="more"></div></article>';
+text('from','✉　来自'+s.place+'的信');text('words',s.body);text('sign',s.date+'　/　'+(sample.includes(s)?'虚构示例':'匿名同学'));
+function act(label,fn,cls=''){let b=document.createElement('button');b.textContent=label;b.className=cls;b.onclick=fn;$('actions').append(b)}
+if(trial){act('返回编辑',edit);act('确认保存到本机',save,'blue')}
+else{act('回一封信',()=>compose(s),'blue');act('下载信件包',()=>download(s));if(prev){act('看看上一封',()=>readLetter(prev),'link');$('more').innerHTML='<div class="compare"><small>拖动对比　上一封 / 这一封</small><div class="photo"><img id="after" alt="当前照片"><img id="before" class="overlay" alt="旧照片"></div><input aria-label="对比照片" type="range" oninput="compare(this.value)" value="50"></div>';$('after').src=s.img;$('before').src=prev.img;compare(50)}
+next.forEach((e,i)=>act('找回信 '+(i+1),()=>{filter='';play(e)},'link'));
+if(saved.some(item=>item.id===s.id))act('删除本机副本',()=>removeLocal(s),'danger')}
+if(!modal.open)modal.showModal();modal.scrollTop=0}
+function compare(v){$('before').style.clipPath='inset(0 '+(100-v)+'% 0 0)'}
+function compose(parent){draft={id:Date.now().toString(36),parent:parent?.id,date:new Date().toLocaleDateString('zh-CN'),place:parent?.place||filter||'',body:'',hint:''};edit()}
+function isBird(s){return s.img&&s.img===document.getElementById('leaf')?.textContent&&Math.hypot(s.x-.28,s.y-.49)<.046}
+function clueList(s){
+if(isBird(s))return ['留意画面左半边，两根树干之间。','叶子里藏着一位长着翅膀的访客。','找找那片大叶子右边，朝下的小尖嘴。'];
+let x=Math.round(s.x*100),y=Math.round(s.y*100);
+return ['看画面'+(x<35?'左侧':x>65?'右侧':'中间')+'，留意'+(y<35?'上方':y>65?'下方':'中段')+'的细节。','从左向右数，藏在第 '+Math.min(3,Math.floor(s.x*3)+1)+' 列（三等分）。','从顶部往下约 '+y+'%，从左往右约 '+x+'%。']
+}
+function edit(){
+modal.close();trial=false;window.scrollTo(0,0);
+app.innerHTML=topLine(draft.parent?'给这个地方回一封信':'把信藏进照片','CREATE')+
+'<div class="layout"><div class="frame" style="padding:20px;gap:14px"><h3>① 选择照片　② 点一下藏信的位置</h3><input aria-label="选择照片" type="file" id="file" accept="image/jpeg,image/png,image/webp"><div class="photo" id="photo"><img id="pic" alt="" hidden></div><small id="tip">照片在本机压缩处理。请避开人脸和私人信息。</small><button class="link" id="use">使用示例插画练习</button></div><div class="paper"><label>校园地点<input id="place" maxlength="32" placeholder="自己填写，如 北门旁的香樟树"></label><label>寻信线索<input id="hint" maxlength="40" placeholder="先写下你的第一条线索"></label><div><button type="button" class="link" id="extra"></button><small id="mode"></small><div id="added"></div></div><label>信的内容<textarea rows="4" id="body" maxlength="300" placeholder="写下想留在这里的一句话"></textarea></label><label><input type="checkbox" id="agree"> 我有权分享这些内容，知道收到文件的人能查看原文和照片。</label><button class="blue" id="try">试找这封信 →</button><small>仅保存到本机。导出信件包后可自行传给朋友。</small></div></div>';
+for(let k of ['place','body','hint']){$(k).value=draft[k];$(k).oninput=()=>draft[k]=$(k).value}
+$('place').disabled=!!draft.parent;
+draft.hints??=[];
+function paintHints(){
+let list=$('added');list.replaceChildren();
+$('extra').textContent=isBird(draft)?'＋ 添加一条 AI 线索':'＋ 添加一条方位线索';
+$('mode').textContent='每点错一次，依次显示一条。用完后提示方向。';
+draft.hints.forEach((h,i)=>{let row=document.createElement('div'),field=document.createElement('input'),del=document.createElement('button');row.className='row';field.style.cssText='flex:1;min-width:100px';field.maxLength=80;field.value=h;field.setAttribute('aria-label','第'+(i+1)+'条补充线索');field.oninput=()=>{draft.hints[i]=field.value;$('hint').dispatchEvent(new Event('input'))};del.textContent='移除';del.onclick=()=>{draft.hints.splice(i,1);paintHints();$('hint').dispatchEvent(new Event('input'))};row.append(field,del);list.append(row)})
+}
+$('extra').onclick=()=>{if(draft.x==null)return alert('请先点照片选择藏点');let h=clueList(draft).find(t=>!draft.hints.includes(t));if(!h)return alert('已有三条提示，之后会自动根据点击方向提示。');draft.hints.push(h);paintHints();$('hint').dispatchEvent(new Event('input'))};paintHints();
+$('agree').checked=!!draft.agree;
+function show(img,reset=true){if(reset){delete draft.x;delete draft.y;draft.hints=[]}draft.img=img;paintHints();$('pic').src=img;$('pic').hidden=false;$('photo').querySelector('span')?.remove();if(draft.x!=null)pin(draft.x,draft.y,'','✉');text('tip','点击画面放置信封，可以重新选点。')}
+if(draft.img)show(draft.img,false);
+$('use').onclick=()=>show(get(draft.place==='操场'?'c':'b').img);
+$('pic').onclick=e=>{let r=e.target.getBoundingClientRect();draft.hints=[];draft.x=(e.clientX-r.left)/r.width;draft.y=(e.clientY-r.top)/r.height;show(draft.img,false)};
+$('file').onchange=async e=>{let file=e.target.files[0];if(!file)return;
+let btn=$('try');btn.disabled=true;
+try{let img=await createImageBitmap(file),c=document.createElement('canvas'),scale=Math.min(1,1440/Math.max(img.width,img.height));c.width=Math.max(1,img.width*scale);c.height=Math.max(1,img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);img.close();if(btn===$('try'))show(c.toDataURL('image/jpeg',.82))}
+catch{alert('照片未能读取，请换一张 JPG 或 PNG。')}finally{btn.disabled=false}};
+$('try').onclick=()=>{draft.place=$('place').value.trim();if(!draft.place)return alert('请填写校园地点');if(draft.x==null||!draft.hint.trim()||!draft.body.trim()||!$('agree').checked)return alert('请选好藏点，写下线索和正文，并确认分享范围。');draft.hints=draft.hints.filter(h=>h.trim());draft.agree=true;play(draft,true)}}
+function save(){
+try{const list=JSON.parse(localStorage.getItem('campusLetters1')||'[]');localStorage.setItem('campusLetters1',JSON.stringify([draft,...list.filter(e=>e.id!==draft.id)]))}
+catch{return alert('未能保存，请换小图或释放本机空间。')}
+if(typeof rawLeafPage!=='undefined'&&draft.img===rawLeafPage)localStorage.removeItem('leafNote_v1');
+home();text('sum','已保存到相册 · 第一张是你的信')
+}
+function removeLocal(s){if(!confirm('仅删除这台设备上的副本。已发出的文件不会改变。'))return;
+for(let key of keys){const list=JSON.parse(localStorage.getItem(key)||'[]');if(list.some(e=>e.id===s.id))localStorage.setItem(key,JSON.stringify(list.filter(e=>e.id!==s.id)))}home()}
+function download(s){
+let chain=[];for(let e=s;e&&!chain.includes(e);e=get(e.parent))if(!sample.includes(e))chain.push(e);else break;
+if(!confirm('文件含当前信及其上游来信的照片与原文，请确认可一起分享。'))return;
+let doc=new DOMParser().parseFromString(original,'text/html');doc.getElementById('payload').textContent=JSON.stringify(chain).replace(/</g,'\\u003c');doc.documentElement.dataset.start=s.id;
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>'+doc.documentElement.outerHTML],{type:'text/html'}));a.download='校园来信-'+s.id+'.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+if(document.documentElement.dataset.start)play(get(document.documentElement.dataset.start)||entries[0]);else home();
+</script></body></html>
